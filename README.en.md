@@ -8,7 +8,7 @@ Launch Google Antigravity through a local HTTP proxy to resolve **Error Loading 
 
 ## Quick start
 
-Start your proxy client and find its HTTP or mixed proxy address in its settings. The launcher is preconfigured for `http://127.0.0.1:10808`. If your port differs, follow the custom proxy instructions below before launching. You can use v2rayN or any client that provides a local HTTP proxy. Quit the installed [Antigravity desktop app](https://antigravity.google/download) completely, then follow the steps for your operating system.
+Open your proxy client and find its **HTTP proxy** or **mixed proxy** address and port. Quit the [Antigravity desktop app](https://antigravity.google/download), then use the launcher for your operating system. When prompted, enter your address in the form `http://<host>:<port>`. The input starts empty.
 
 | System | Download | Launch |
 | --- | --- | --- |
@@ -19,12 +19,12 @@ After launch, open the model list and send a message. Check that the list loads 
 
 ## Custom proxy or install path
 
-On Windows, the launcher looks for `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`. If the install path or proxy port differs, edit the corresponding values in the `.cmd` file.
+On Windows, the launcher looks for `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`. If the install path differs, edit `APP` in the `.cmd` file.
 
-On macOS, the launcher searches the system and user Applications folders. On Linux, it searches `PATH` and `/opt/antigravity`. Replace the example values below with your proxy address or the full path to the desktop executable.
+On macOS, the launcher searches the system and user Applications folders. On Linux, it searches `PATH` and `/opt/antigravity`. To skip the prompt, set the `ANTIGRAVITY_PROXY` environment variable before running the launcher. On macOS and Linux, use `ANTIGRAVITY_BIN` to specify a desktop executable.
 
 ```sh
-ANTIGRAVITY_PROXY=http://127.0.0.1:7890 sh ./launch-antigravity.sh
+ANTIGRAVITY_PROXY='http://HOST:PORT' sh ./launch-antigravity.sh
 ANTIGRAVITY_BIN="/path/to/antigravity" sh ./launch-antigravity.sh
 ```
 

@@ -1,11 +1,22 @@
 #!/bin/sh
 set -eu
 
-proxy=${ANTIGRAVITY_PROXY:-http://127.0.0.1:10808}
+proxy=${ANTIGRAVITY_PROXY:-}
+if [ -z "$proxy" ]; then
+    printf '%s' 'Enter your HTTP proxy URL (http://HOST:PORT): ' >&2
+    IFS= read -r proxy || proxy=''
+fi
+
 case "$proxy" in
-    http://?*) ;;
-    *) printf '%s\n' 'Set ANTIGRAVITY_PROXY to an HTTP proxy URL, such as http://127.0.0.1:10808.' >&2; exit 1 ;;
+    *[[:space:]]*) proxy='' ;;
 esac
+
+port=${proxy##*:}
+if ! printf '%s\n' "$proxy" | grep -Eiq '^http://([a-z0-9.-]+|\[[0-9a-f:]+\]):[0-9]{1,5}$' ||
+    [ "$port" -lt 1 ] || [ "$port" -gt 65535 ]; then
+    printf '%s\n' 'Enter an HTTP proxy URL in the form http://HOST:PORT.' >&2
+    exit 1
+fi
 
 app=${ANTIGRAVITY_BIN:-}
 case "$(uname -s)" in

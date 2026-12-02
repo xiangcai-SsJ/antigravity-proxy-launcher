@@ -8,7 +8,7 @@
 
 ## 快速开始
 
-先启动你的代理客户端，在客户端设置里查看实际的 HTTP 或混合代理地址。启动器预填的是 `http://127.0.0.1:10808`。如果你的端口不同，先按下文修改再启动。可以用 v2rayN 或其他提供本地 HTTP 代理的客户端。完全退出已安装的 [Antigravity 桌面端](https://antigravity.google/download)，再按系统启动。
+打开你的代理客户端，在设置里找到 **HTTP 代理**或**混合代理**的地址和端口。完全退出 [Antigravity 桌面端](https://antigravity.google/download)，再按下表启动。看到提示后，输入自己的地址，格式为 `http://<主机>:<端口>`。地址栏初始为空。
 
 | 系统 | 下载 | 启动 |
 | --- | --- | --- |
@@ -19,12 +19,12 @@
 
 ## 自定义代理或安装路径
 
-Windows 默认查找 `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`。如果安装路径或代理端口不同，编辑 `.cmd` 中对应的值。
+Windows 默认查找 `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`。如果安装路径不同，编辑 `.cmd` 中的 `APP`。
 
-macOS 脚本会搜索系统和用户的 Applications 目录。Linux 脚本会搜索 `PATH` 和 `/opt/antigravity`。如需指定自定义地址或路径，把下面的示例值换成你的实际值。
+macOS 脚本会搜索系统和用户的 Applications 目录。Linux 脚本会搜索 `PATH` 和 `/opt/antigravity`。如需跳过交互输入，可在运行前设置环境变量 `ANTIGRAVITY_PROXY`。在 macOS 和 Linux 上还可以用 `ANTIGRAVITY_BIN` 指定桌面程序路径。
 
 ```sh
-ANTIGRAVITY_PROXY=http://127.0.0.1:7890 sh ./launch-antigravity.sh
+ANTIGRAVITY_PROXY='http://HOST:PORT' sh ./launch-antigravity.sh
 ANTIGRAVITY_BIN="/path/to/antigravity" sh ./launch-antigravity.sh
 ```
 
