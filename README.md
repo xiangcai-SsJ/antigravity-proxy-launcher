@@ -8,7 +8,7 @@
 
 ## 快速开始
 
-先启动本地 HTTP 或混合代理，默认地址为 `http://127.0.0.1:10808`。可以用 v2rayN 或其他提供本地 HTTP 代理的客户端。完全退出已安装的 [Antigravity 桌面端](https://antigravity.google/download)，再按系统启动。
+先启动你的代理客户端，在客户端设置里查看实际的 HTTP 或混合代理地址。启动器预填的是 `http://127.0.0.1:10808`。如果你的端口不同，先按下文修改再启动。可以用 v2rayN 或其他提供本地 HTTP 代理的客户端。完全退出已安装的 [Antigravity 桌面端](https://antigravity.google/download)，再按系统启动。
 
 | 系统 | 下载 | 启动 |
 | --- | --- | --- |

@@ -8,7 +8,7 @@ Launch Google Antigravity through a local HTTP proxy to resolve **Error Loading 
 
 ## Quick start
 
-Start a local HTTP or mixed proxy at `http://127.0.0.1:10808`, the default address. You can use v2rayN or any client that provides a local HTTP proxy. Quit the installed [Antigravity desktop app](https://antigravity.google/download) completely, then follow the steps for your operating system.
+Start your proxy client and find its HTTP or mixed proxy address in its settings. The launcher is preconfigured for `http://127.0.0.1:10808`. If your port differs, follow the custom proxy instructions below before launching. You can use v2rayN or any client that provides a local HTTP proxy. Quit the installed [Antigravity desktop app](https://antigravity.google/download) completely, then follow the steps for your operating system.
 
 | System | Download | Launch |
 | --- | --- | --- |
