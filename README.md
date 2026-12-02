@@ -1,5 +1,7 @@
 # Antigravity v2rayN 启动器
 
+**简体中文** · [English](README.en.md)
+
 ![Antigravity 显示 Error Loading Models，刷新 Google OAuth 令牌时连接超时](docs/error-loading-models.png)
 
 Windows 上用于启动 Google Antigravity 的批处理脚本。如果 Antigravity 打开后提示 **Error Loading Models**，日志里又有访问 `oauth2.googleapis.com/token` 时的 `dial tcp ...:443` 超时，可以试试让它从启动时就继承本地代理设置。
