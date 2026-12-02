@@ -30,11 +30,4 @@ ANTIGRAVITY_BIN="/path/to/antigravity" sh ./launch-antigravity.sh
 
 The launcher checks whether the Google OAuth endpoint is reachable through the proxy, then passes the proxy settings to the Antigravity desktop app and its background processes. The settings apply to that launch. System proxy settings and user data stay as they are.
 
-## Verification results
-
-**All checks performed passed.**
-
-- **Windows 11 · Desktop test passed:** The model list loaded and a full reply completed with Antigravity 2.36.0 and v2rayN 7.25.6.
-- **macOS / Linux · Simulated launcher tests passed:** The checks covered proxy arguments and error handling. Desktop sign-in and model replies still need to be verified on real installations.
-
 [MIT License](LICENSE)

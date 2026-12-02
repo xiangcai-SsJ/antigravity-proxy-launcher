@@ -30,11 +30,4 @@ ANTIGRAVITY_BIN="/path/to/antigravity" sh ./launch-antigravity.sh
 
 启动器先检查 Google OAuth 端点能否通过代理访问，再把代理地址传给 Antigravity 桌面端及其后台进程。设置仅对这次启动生效，系统代理和用户数据保持原样。
 
-## 验证结果
-
-**已执行的检查全部通过。**
-
-- **Windows 11 · 桌面实测通过**：使用 Antigravity 2.36.0 和 v2rayN 7.25.6，打开模型列表并收到完整回复。
-- **macOS / Linux · 启动脚本模拟测试通过**：验证了代理参数传递和错误处理。桌面端登录与模型回复尚待实机验证。
-
 [MIT 许可证](LICENSE)
